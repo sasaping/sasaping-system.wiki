@@ -1,4 +1,4 @@
-## Elastic Search 도입으로 검색 성능 최적화
+# Elastic Search 도입으로 검색 성능 최적화
 
 > **Elastic Search 도입 배경**
 > 
