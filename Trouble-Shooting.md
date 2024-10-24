@@ -61,10 +61,10 @@
     
     기존
     
-    ![image (5).png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/6a7a83c1-ee09-4bf4-bf74-5af8127c561a/image_(5).png)
-    
+    ![image (5) (2)](https://github.com/user-attachments/assets/04a4c8ed-5baa-4f0a-a23e-3cbda6d7a31b)
+
     개선 후
     
-    ![image (2).png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/bfb0727c-9358-4cfd-ac1f-4d61ee824190/image_(2).png)
-    
+    ![image (2) (1)](https://github.com/user-attachments/assets/7fc8b240-942e-4480-ac63-74d58233672c)
+
     분산락과 Kafka 도입 후 쿠폰 발급 API에 많은 요청이 발생해도 동시성 이슈가 발생하지 않으며 처리량이 50/sec > 222/sec 으로 **약 344% 이상 향상**
